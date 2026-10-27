@@ -1,8 +1,10 @@
 import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Footer } from './pages/footer/footer';
+import { RouterOutlet, RouterLinkWithHref, RouterLinkActive } from '@angular/router';
+
 
 @Component({
-  imports: [RouterOutlet],
+  imports: [Footer, RouterOutlet, RouterLinkWithHref, RouterLinkActive],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',
