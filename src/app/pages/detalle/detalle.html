@@ -1,0 +1,9 @@
+@if (libro(); as l){
+  <h2> {{l.titulo}} </h2>
+  <p> {{l.autor}} </p>
+  <p> {{l.genero}} </p>
+  <button (click)="siguiente(l.id)">Siguiente</button>
+  <button (click)="miCuenta()">Mi Cuenta</button>
+} @else {
+  <p> No existe el libro con ese id {{id()}} </p>
+}

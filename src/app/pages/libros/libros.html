@@ -1,1 +1,19 @@
-<p>libros works!</p>
+<h2>Libreria</h2>
+
+<p>
+  <a routerLink="/libros">Todos</a>
+  <a routerLink="/libros" [queryParams]="{genero: 'novela'}">Novela</a>
+  <a routerLink="/libros" [queryParams]="{genero: 'realismo'}">Realismo magico</a>
+  <a routerLink="/libros" [queryParams]="{genero: 'distopia'}">Distopia</a>
+</p>
+
+<ul>
+  @for( l of lista(); track l.id){
+    <li>
+      <a [routerLink] ="['/libros', l.id]"> {{l.titulo}}</a>
+    </li>
+  } @empty {
+    <li> No hay libros disponibles </li>
+  }
+
+</ul>
