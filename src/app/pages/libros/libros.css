@@ -1,0 +1,40 @@
+nav{
+  display:flex;
+  align-items: center;
+  gap:1rem;
+}
+
+nav a{
+  text-decoration: none;
+  color: var(--texto);
+}
+
+nav a.activo{
+  font-weight: bold;
+  color: var(--acento);
+  text-decoration: underline;
+}
+
+nav a:hover{
+  color: var(--acento-hover);
+}
+
+li{
+  margin-bottom: 0.5rem;
+}
+
+li a{
+  text-decoration: none;
+  color: var(--texto);
+}
+
+li a:hover{
+  color: var(--acento-hover);
+}
+
+.genero{
+  color: var(--texto-suave);
+  font-size: 0.875rem;
+  margin-left: 0.5rem;
+  letter-spacing: 0.05em;
+}

@@ -1,0 +1,69 @@
+.volver {
+  display: inline-block;
+  margin-bottom: 1rem;
+  color: var(--acento);
+  text-decoration: none;
+}
+
+.volver:hover {
+  color: var(--acento-hover);
+  text-decoration: underline;
+}
+
+/* ---------- La tarjeta ---------- */
+.ficha {
+  max-width: 40rem;  /* que no se estire a todo el ancho */
+  padding: 1.5rem;
+  background-color: var(--superficie);
+  border: 1px solid var(--borde);
+  border-radius: 0.5rem;
+}
+
+/* ---------- Jerarquía del texto ---------- */
+.titulo {
+  margin: 0 0 0.5rem;
+  font-size: 1.75rem;
+  line-height: 1.15;
+  color: var(--texto);
+}
+
+.autor {
+  margin: 0 0 1rem;
+  color: var(--texto-suave);     /* dato secundario */
+}
+
+/* Insignia: categoría*/
+.genero {
+  display: inline-block;         /* para que padding y borde se apliquen bien */
+  padding: 0.125rem 0.5rem;
+  border: 1px solid var(--borde);
+  border-radius: 0.25rem;        /* $radio-sm */
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--texto-suave);
+}
+
+/* ---------- Zona de botones ---------- */
+.acciones {
+  display: flex;
+  flex-wrap: wrap;               /* en móvil, un botón debajo del otro */
+  gap: 0.5rem;
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--borde);  /* separa información y acciones */
+}
+
+/* ---------- Libro no encontrado ---------- */
+.error {
+  margin: 0 0 1rem;
+  color: var(--peligro);
+}
+
+.ficha a {
+  color: var(--acento);
+}
+
+.ficha a:hover {
+  color: var(--acento-hover);
+}

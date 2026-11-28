@@ -1,0 +1,20 @@
+nav{
+  display:flex;
+  align-items: center;
+  gap:1rem;
+}
+
+nav a{
+  text-decoration:none;
+  color:var(--texto);
+}
+
+nav a.activo{
+  font-weight:bold;
+  color:var(--acento);
+  text-decoration:underline;
+}
+
+nav a:hover{
+  color:var(--acento-hover);
+}

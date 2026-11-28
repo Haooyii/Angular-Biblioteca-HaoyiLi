@@ -1,9 +1,9 @@
 import { Component, computed, inject, input } from '@angular/core';
 import { LibrosService } from '../../libros.service';
-import { RouterLink } from '@angular/router';
+import { RouterLink, RouterLinkActive } from '@angular/router';
 
 @Component({
-  imports: [RouterLink],
+  imports: [RouterLink, RouterLinkActive],
   selector: 'app-libros',
   styleUrl: './libros.css',
   templateUrl: './libros.html',

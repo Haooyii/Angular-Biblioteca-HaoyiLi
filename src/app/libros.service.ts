@@ -11,11 +11,11 @@ interface Libro {
 export class LibrosService{
 
   private readonly libros: Libro[] = [
-    { id: 1, titulo: 'El Quijote', autor: 'Miguel de Cervantes', genero: 'novela' },
-    { id: 2, titulo: 'Cien años de soledad', autor: 'Gabriel García Márquez', genero: 'realismo' },
-    { id: 3, titulo: '1984', autor: 'George Orwell', genero: 'distopia' },
-    { id: 4, titulo: 'Matar a un ruiseñor', autor: 'Harper Lee', genero: 'novela' },
-    { id: 5, titulo: 'El gran Gatsby', autor: 'F. Scott Fitzgerald', genero: 'novela' }
+    { id: 1, titulo: 'El Quijote', autor: 'Miguel de Cervantes', genero: 'Novela' },
+    { id: 2, titulo: 'Cien años de soledad', autor: 'Gabriel García Márquez', genero: 'Realismo Mágico' },
+    { id: 3, titulo: '1984', autor: 'George Orwell', genero: 'Distopía' },
+    { id: 4, titulo: 'Matar a un ruiseñor', autor: 'Harper Lee', genero: 'Novela' },
+    { id: 5, titulo: 'El gran Gatsby', autor: 'F. Scott Fitzgerald', genero: 'Novela' }
   ];
 
   obtenerTodos(genero?:string):Libro[]{

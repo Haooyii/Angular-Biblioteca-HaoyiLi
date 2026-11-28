@@ -1,9 +1,19 @@
-@if (libro(); as l){
-  <h2> {{l.titulo}} </h2>
-  <p> {{l.autor}} </p>
-  <p> {{l.genero}} </p>
-  <button (click)="siguiente(l.id)">Siguiente</button>
-  <button (click)="miCuenta()">Mi Cuenta</button>
+<a class="volver" routerLink="/libros">← Volver al catálogo</a>
+
+@if (libro(); as l) {
+  <article class="ficha">
+    <h2 class="titulo">{{ l.titulo }}</h2>
+    <p class="autor">{{ l.autor }}</p>
+    <span class="genero">{{ l.genero }}</span>
+
+    <div class="acciones">
+      <button class="boton-principal" (click)="siguiente(l.id)">Siguiente libro</button>
+      <button class="boton-secundario" (click)="miCuenta()">Ir a mi cuenta</button>
+    </div>
+  </article>
 } @else {
-  <p> No existe el libro con ese id {{id()}} </p>
+  <article class="ficha">
+    <p class="error">No hemos encontrado ningún libro con el id {{ id() }}.</p>
+    <a routerLink="/libros">Ver todos los libros</a>
+  </article>
 }

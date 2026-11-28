@@ -1,16 +1,19 @@
-<h2>Libreria</h2>
+<h2>Catálogo</h2>
 
-<p>
-  <a routerLink="/libros">Todos</a>
-  <a routerLink="/libros" [queryParams]="{genero: 'novela'}">Novela</a>
-  <a routerLink="/libros" [queryParams]="{genero: 'realismo'}">Realismo magico</a>
-  <a routerLink="/libros" [queryParams]="{genero: 'distopia'}">Distopia</a>
-</p>
+<nav>
+  <a routerLink="/libros" routerLinkActive="activo" [routerLinkActiveOptions]="{ exact: true }">Todos</a>
+  <a routerLink="/libros" [queryParams]="{genero: 'Novela'}" routerLinkActive="activo" [routerLinkActiveOptions]="{ exact: true }">Novela</a>
+  <a routerLink="/libros" [queryParams]="{genero: 'Realismo Mágico'}" routerLinkActive="activo" [routerLinkActiveOptions]="{ exact: true }">Realismo mágico</a>
+  <a routerLink="/libros" [queryParams]="{genero: 'Distopía'}" routerLinkActive="activo" [routerLinkActiveOptions]="{ exact: true }">Distopía</a>
+</nav>
 
 <ul>
   @for( l of lista(); track l.id){
     <li>
-      <a [routerLink] ="['/libros', l.id]"> {{l.titulo}}</a>
+      <a [routerLink] ="['/libros', l.id]">{{l.titulo}}</a>
+      @if(genero() !== l.genero){
+        <span class="genero">{{l.genero}}</span>
+      }
     </li>
   } @empty {
     <li> No hay libros disponibles </li>

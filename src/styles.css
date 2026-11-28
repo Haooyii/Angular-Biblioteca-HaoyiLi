@@ -1,7 +1,68 @@
-/* You can add global styles to this file, and also import other style files */
-body{
-    margin: 0;
-    font-family: system-ui, sans-serif;
-    color: #222;;
-    background-color: #fffaf3;
+
+:root {
+  /* ---------- Fondos ---------- */
+  --fondo: #14120f;            /* body: el fondo de toda la página */
+  --superficie: #1f1b16;       /* header, footer y tarjetas de libros/autores */
+  --superficie-alta: #2a251e;  /* hover de tarjetas, inputs, fila activa de una tabla */
+
+  /* ---------- Texto ---------- */
+  --texto: #e8dcc4;            /* texto principal: h1, h2, párrafos, enlaces del menú (13,8:1) */
+  --texto-suave: #a89d88;      /* lo secundario: footer, fechas, autor/año de un libro (6,4:1) */
+
+  /* ---------- Acento dorado: lo que se pulsa o marca dónde estás ---------- */
+  --acento: #c9a96e;           /* enlace activo del menú, enlaces del contenido, botón principal (8,4:1) */
+  --acento-hover: #dcc08a;     /* hover de todo lo que usa --acento */
+
+  /* ---------- Bordes ---------- */
+  --borde: #4a4136;            /* líneas decorativas: separar header/footer, borde de tarjetas */
+  --borde-control: #857760;    /* borde de inputs y selects (necesita 3:1, este da 3,9:1) */
+
+  /* ---------- Estados ---------- */
+  --peligro: #e5675f;          /* errores de formulario, botón "Devolver"/"Borrar" (5,3:1) */
+  --exito: #6fae4a;            /* mensaje "Préstamo realizado", validación correcta (6,4:1) */
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background-color: var(--fondo);
+  color: var(--texto);         /* lo heredan todas las páginas */
+}
+
+/* Base común de los dos botones */
+.boton-principal,
+.boton-secundario {
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--acento);
+  border-radius: 0.5rem;
+  font: inherit;
+  /* los <button> no heredan la fuente */
+  cursor: pointer;
+}
+
+a.boton-principal, a.boton-secundario {
+  text-decoration: none;
+  display: inline-block;
+}
+
+/* Principal: fondo dorado, texto oscuro (8,4:1) */
+.boton-principal {
+  background-color: var(--acento);
+  color: var(--fondo);
+}
+
+.boton-principal:hover {
+  background-color: var(--acento-hover);
+  border-color: var(--acento-hover);
+}
+
+/* Secundario: borde dorado, fondo transparente */
+.boton-secundario {
+  background-color: transparent;
+  color: var(--acento);
+}
+
+.boton-secundario:hover {
+  border-color: var(--acento-hover);
+  color: var(--acento-hover);
 }

@@ -1,17 +1,45 @@
+header{
+  display:flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--superficie);
+  padding: 1rem 2rem;
+  border-bottom: 1px solid var(--borde);
+}
+
+h1{
+  margin: 0;
+  color: var(--texto);
+}
+
 nav{
-    display: flex;
-    justify-content: space-around;
-    background-color: bisque;
-    padding: 1.5em;
+  display:flex;
+  align-items: center;
+  gap:1rem;
 }
 
-nav a {
-    font-weight: bolder;
-    text-decoration: none;
-    font-size: 1.5em;
-    color: black;
+nav a{
+  text-decoration: none;
+  color: var(--texto);
 }
 
-nav a.activo {
-    color: darkblue;
+nav .activo{
+  text-decoration: underline;
+  font-weight: bold;
+  color: var(--acento);
+}
+
+nav a:hover{
+  color: var(--acento-hover);
+}
+
+:host{
+  display:flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main{
+  flex: 1;
+  padding: 1rem 2rem;
 }
