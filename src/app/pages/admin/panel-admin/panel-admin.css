@@ -1,0 +1,10 @@
+nav a{
+  text-decoration: none;
+  color: var(--texto);
+}
+
+nav a.activo{
+  font-weight: bold;
+  color: var(--acento);
+  text-decoration: underline;
+}

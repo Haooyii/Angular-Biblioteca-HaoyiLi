@@ -32,6 +32,11 @@ export const routes: Routes = [
     title: 'Mi Cuenta · Biblioteca',
     loadChildren: () => import('./pages/mi-cuenta/mi-cuenta/mi-cuenta.routes').then( m => m.MiCuentaRoutes )
   },
+  {
+    path: 'admin',
+    title: 'Panel Admin · Biblioteca',
+    loadChildren: () => import('./pages/admin/admin-routes').then( m => m.AdminRoutes ) 
+  },
   { path: '**',
     title: 'No Encontrado · Biblioteca',
     component: NoEncontrado
