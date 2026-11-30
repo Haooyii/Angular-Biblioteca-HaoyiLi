@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, input } from '@angular/core';
 import { RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
 
 @Component({
@@ -7,4 +7,6 @@ import { RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
   styleUrl: './panel-admin.css',
   templateUrl: './panel-admin.html',
 })
-export class PanelAdmin {}
+export class PanelAdmin {
+  rol = input<string>();
+}

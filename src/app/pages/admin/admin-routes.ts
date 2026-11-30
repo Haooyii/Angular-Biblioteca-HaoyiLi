@@ -7,7 +7,6 @@ export const AdminRoutes: Routes = [
   {
     path: '',
     component: PanelAdmin,
-    data: {rol: 'admin'},
     children: [
       { path: '', redirectTo: 'libros', pathMatch: 'full' },
       { path: 'libros', component: AdminLibros },
