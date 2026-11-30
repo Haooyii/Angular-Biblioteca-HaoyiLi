@@ -1,6 +1,9 @@
-<h2>Panel de Administración</h2>
-<p>Rol: {{rol()}}</p>
-<nav>
+<div class="cabecera">
+  <h2>Panel de administración</h2>
+  <span class="insignia">{{ rol() }}</span>
+</div>
+
+<nav class="pestanas">
   <a routerLink="libros" routerLinkActive="activo">Libros</a>
 </nav>
 

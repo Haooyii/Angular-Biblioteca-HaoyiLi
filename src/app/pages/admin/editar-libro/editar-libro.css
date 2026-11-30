@@ -1,0 +1,32 @@
+h3 {
+  margin: 0 0 1.5rem;
+}
+
+/* Etiqueta encima del input */
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  color: var(--texto-suave);
+}
+
+.aviso {
+  margin: 0.75rem 0 0;
+  font-size: 0.875rem;
+  color: var(--acento);
+}
+
+.acciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--borde);
+}
+
+.error {
+  margin: 0 0 1rem;
+  color: var(--peligro);
+}

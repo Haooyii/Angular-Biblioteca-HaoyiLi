@@ -1,0 +1,39 @@
+.tabla {
+  width: 100%;
+  border-collapse: collapse;   /* bordes de celdas juntos, no dobles */
+}
+
+.tabla th,
+.tabla td {
+  padding: 0.75rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid var(--borde);
+}
+
+/* Cabecera */
+.tabla thead {
+  background-color: var(--superficie);
+}
+
+.tabla th {
+  font-size: 0.875rem;
+  color: var(--texto-suave);
+}
+
+/* Fila al pasar el ratón */
+.tabla tbody tr:hover {
+  background-color: var(--superficie-alta);
+}
+
+.suave {
+  color: var(--texto-suave);
+}
+
+.acciones {
+  text-align: right;
+}
+
+.boton-pequeno {
+  padding: 0.25rem 0.75rem;
+  font-size: 0.875rem;
+}

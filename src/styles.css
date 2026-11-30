@@ -66,3 +66,47 @@ a.boton-principal, a.boton-secundario {
   border-color: var(--acento-hover);
   color: var(--acento-hover);
 }
+
+/* =========================================================
+   Piezas reutilizables (las usa más de una página)
+   ========================================================= */
+
+/* Insignia: etiqueta pequeña de categoría o estado. Solo informa, no se pulsa */
+.insignia {
+  display: inline-block;
+  padding: 0.125rem 0.5rem;
+  border: 1px solid var(--borde);
+  border-radius: 0.25rem;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--texto-suave);
+}
+
+/* Ficha: tarjeta para un elemento o un formulario */
+.ficha {
+  max-width: 40rem;
+  padding: 1.5rem;
+  background-color: var(--superficie);
+  border: 1px solid var(--borde);
+  border-radius: 0.5rem;
+}
+
+/* Campos de formulario */
+input[type="text"] {
+  width: 100%;
+  box-sizing: border-box;      /* el padding no suma al 100% de ancho */
+  padding: 0.5rem 0.75rem;
+  background-color: var(--superficie-alta);
+  border: 1px solid var(--borde-control);
+  border-radius: 0.5rem;
+  font: inherit;
+  color: var(--texto);
+}
+
+/* Botón desactivado */
+.boton-principal:disabled,
+.boton-secundario:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

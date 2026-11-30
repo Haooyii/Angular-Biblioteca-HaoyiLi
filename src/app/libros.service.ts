@@ -34,7 +34,7 @@ export class LibrosService{
   idSiguiente(idActual:number){
     const lista = this._libros();
     const indice = lista.findIndex((l) => l.id === idActual);
-    return lista[(indice + 1) % this.libros.length].id;
+    return lista[(indice + 1) % lista.length].id;
   }
 
   actualizarTitulo(id:number, titulo:string){

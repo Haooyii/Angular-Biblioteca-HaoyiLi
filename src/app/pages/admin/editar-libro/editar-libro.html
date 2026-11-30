@@ -1,1 +1,24 @@
-<p>editar-libro works!</p>
+@if (original(); as l) {
+  <div class="ficha">
+    <h3>Editar libro</h3>
+
+    <label class="campo">
+      Título
+      <input type="text" [(ngModel)]="titulo" />
+    </label>
+
+    @if (haySinGuardar()) {
+      <p class="aviso">● Cambios sin guardar</p>
+    }
+
+    <div class="acciones">
+      <button class="boton-principal" (click)="guardar()" [disabled]="!haySinGuardar()">Guardar</button>
+      <a class="boton-secundario" routerLink="/admin/libros">Cancelar</a>
+    </div>
+  </div>
+} @else {
+  <div class="ficha">
+    <p class="error">No existe ningún libro con ese id.</p>
+    <a class="boton-secundario" routerLink="/admin/libros">Volver a la lista</a>
+  </div>
+}

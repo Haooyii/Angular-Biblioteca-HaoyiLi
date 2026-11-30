@@ -1,10 +1,37 @@
-nav a{
-  text-decoration: none;
-  color: var(--texto);
+/* Título + insignia del rol en la misma línea */
+.cabecera {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
 }
 
-nav a.activo{
-  font-weight: bold;
+.cabecera h2 {
+  margin: 0;
+}
+
+/* Pestañas */
+.pestanas {
+  display: flex;
+  gap: 1.5rem;
+  border-bottom: 1px solid var(--borde);
+  margin-bottom: 1.5rem;
+}
+
+.pestanas a {
+  padding: 0.5rem 0;
+  margin-bottom: -1px;                   /* la línea activa tapa la del nav */
+  border-bottom: 2px solid transparent;  /* reserva el hueco: no "salta" */
+  color: var(--texto);
+  text-decoration: none;
+}
+
+.pestanas a:hover {
+  color: var(--acento-hover);
+}
+
+.pestanas a.activo {
   color: var(--acento);
-  text-decoration: underline;
+  font-weight: bold;
+  border-bottom-color: var(--acento);
 }

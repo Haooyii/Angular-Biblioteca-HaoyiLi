@@ -1,10 +1,22 @@
-<h3>Libros</h3>
-
-<ul>
-  @for( l of servicio.libros(); track l.id){
-    <li>
-      {{l.titulo}} -
-      <a [routerLink]="['/admin/libros', l.id]">Editar</a>
-    </li>
-  }
-</ul>
+<table class="tabla">
+  <thead>
+    <tr>
+      <th>Título</th>
+      <th>Autor</th>
+      <th>Género</th>
+      <th>Acciones</th>
+    </tr>
+  </thead>
+  <tbody>
+    @for (l of servicio.libros(); track l.id) {
+      <tr>
+        <td>{{ l.titulo }}</td>
+        <td class="suave">{{ l.autor }}</td>
+        <td><span class="insignia">{{ l.genero }}</span></td>
+        <td class="acciones">
+          <a class="boton-secundario boton-pequeno" [routerLink]="['/admin/libros', l.id]">Editar</a>
+        </td>
+      </tr>
+    }
+  </tbody>
+</table>
