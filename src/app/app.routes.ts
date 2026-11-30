@@ -39,6 +39,11 @@ export const routes: Routes = [
     canActivate: [authGuard],
     loadChildren: () => import('./pages/admin/admin-routes').then( m => m.AdminRoutes )
   },
+  {path: 'login',
+    title: 'Iniciar Sesión · Biblioteca',
+    loadComponent: () => import('./pages/login/login').then( m => m.Login )
+
+  },
   { path: '**',
     title: 'No Encontrado · Biblioteca',
     component: NoEncontrado
