@@ -33,6 +33,10 @@ nav a:hover{
   color: var(--acento-hover);
 }
 
+nav a.activo.boton-secundario{
+  text-decoration: none;
+}
+
 :host{
   display:flex;
   flex-direction: column;

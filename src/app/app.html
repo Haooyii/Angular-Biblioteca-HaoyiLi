@@ -5,7 +5,13 @@
       <a routerLink="/libros" routerLinkActive="activo">Libros</a>
       <a routerLink="/autores" routerLinkActive="activo">Autores</a>
       <a routerLink="/mi-cuenta" routerLinkActive="activo">Mi cuenta</a>
-      <a routerLink="/login" routerLinkActive="activo">Iniciar sesión</a>
+
+      @if (authService.logueado()){
+        <a (click)="salir()" class="boton-secundario" routerLink="/login" routerLinkActive="activo">Cerrar sesión</a>
+      } @else {
+        <a class="boton-secundario" routerLink="/login" routerLinkActive="activo">Iniciar sesión</a>
+      }
+
   </nav>
 </header>
 
