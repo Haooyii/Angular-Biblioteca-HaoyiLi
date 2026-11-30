@@ -1,6 +1,7 @@
 import { Routes } from '@angular/router';
 import { Inicio } from './pages/inicio/inicio';
 import { NoEncontrado } from './pages/no-encontrado/no-encontrado';
+import { authGuard } from './guards/auth-guard';
 
 export const routes: Routes = [
   { path: '',
@@ -35,7 +36,8 @@ export const routes: Routes = [
   {
     path: 'admin',
     title: 'Panel Admin · Biblioteca',
-    loadChildren: () => import('./pages/admin/admin-routes').then( m => m.AdminRoutes ) 
+    canActivate: [authGuard],
+    loadChildren: () => import('./pages/admin/admin-routes').then( m => m.AdminRoutes )
   },
   { path: '**',
     title: 'No Encontrado · Biblioteca',
