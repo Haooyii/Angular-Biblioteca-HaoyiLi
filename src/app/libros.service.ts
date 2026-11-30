@@ -1,6 +1,6 @@
 import { Service, Signal, signal } from "@angular/core";
 
-interface Libro {
+export interface Libro {
   id: number,
   titulo: string,
   autor: string,

@@ -1,5 +1,5 @@
 import { Component, computed, inject, input } from '@angular/core';
-import { LibrosService } from '../../libros.service';
+import { Libro, LibrosService } from '../../libros.service';
 import { Router, RouterLink } from '@angular/router';
 
 @Component({
@@ -13,7 +13,7 @@ export class Detalle {
   private router = inject(Router);
 
   id = input();
-  libro = computed( () => this.servicio.obtenerPorId(Number(this.id())) );
+  libro = input.required<Libro>();
 
   siguiente(idActual:number){
     this.router.navigate(

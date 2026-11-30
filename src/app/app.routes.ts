@@ -2,6 +2,7 @@ import { Routes } from '@angular/router';
 import { Inicio } from './pages/inicio/inicio';
 import { NoEncontrado } from './pages/no-encontrado/no-encontrado';
 import { authGuard } from './guards/auth-guard';
+import { libroResolver, libroTitulo } from './resolvers/libro.resolver';
 
 export const routes: Routes = [
   { path: '',
@@ -20,7 +21,8 @@ export const routes: Routes = [
   },
   {
     path: 'libros/:id',
-    title: 'Detalle · Biblioteca',
+    title: libroTitulo,
+    resolve: {libro:libroResolver},
     loadComponent: () => import('./pages/detalle/detalle').then( m => m.Detalle )
   },
   {
