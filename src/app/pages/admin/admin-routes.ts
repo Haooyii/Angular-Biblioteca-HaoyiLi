@@ -2,6 +2,7 @@ import { Routes } from "@angular/router";
 import { PanelAdmin } from "./panel-admin/panel-admin";
 import { AdminLibros } from "./admin-libros/admin-libros";
 import { EditarLibro } from "./editar-libro/editar-libro";
+import { sinGuardarGuard } from "../../guards/sin-guardar-guard";
 
 export const AdminRoutes: Routes = [
   {
@@ -13,7 +14,8 @@ export const AdminRoutes: Routes = [
       { path: 'libros', component: AdminLibros },
       {
         path: 'libros/:id',
-        component: EditarLibro
+        component: EditarLibro,
+        canDeactivate: [sinGuardarGuard]
       }
     ]
   }
