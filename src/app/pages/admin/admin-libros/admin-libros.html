@@ -1,1 +1,10 @@
-<p>admin-libros works!</p>
+<h3>Libros</h3>
+
+<ul>
+  @for( l of servicio.libros(); track l.id){
+    <li>
+      {{l.titulo}} -
+      <a [routerLink]="['/admin/libros', l.id]">Editar</a>
+    </li>
+  }
+</ul>

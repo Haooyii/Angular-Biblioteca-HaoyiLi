@@ -7,7 +7,7 @@
       <a routerLink="/mi-cuenta" routerLinkActive="activo">Mi cuenta</a>
 
       @if (authService.logueado()){
-        <a (click)="salir()" class="boton-secundario" routerLink="/login" routerLinkActive="activo">Cerrar sesión</a>
+        <a (click)="salir()" class="boton-secundario" routerLinkActive="activo">Cerrar sesión</a>
       } @else {
         <a class="boton-secundario" routerLink="/login" routerLinkActive="activo">Iniciar sesión</a>
       }
